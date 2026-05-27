@@ -4,7 +4,7 @@ A venture machine dedicated to frontier founders building AI-first companies.
 
 ### What we ship publicly
 
-- **[Nomenco](https://nomenco.com)** — premium AI-powered company naming for pre-incorporation founders. One $1,900 session generates a structured brief, candidates across five naming territories, .com pre-filtered upstream, and US + EU trademark conflict checks against USPTO and EUIPO. Output is a defensible shortlist with full brand direction.
+- **[Nomenco](https://nomenco.com)** — premium AI-powered company naming for pre-incorporation founders. One structured session generates a brief, candidates across five naming territories, .com pre-filtered upstream, and US + EU trademark conflict checks against USPTO and EUIPO. Output is a defensible shortlist with full brand direction.
 - **[Frontier](https://frontier.aberlay.com)** — a Substack on what AI is actually doing to companies. Operator pattern-recognition drawn from 26 years of enterprise R&D and hundreds of evaluated startups.
 
 ### Open source
